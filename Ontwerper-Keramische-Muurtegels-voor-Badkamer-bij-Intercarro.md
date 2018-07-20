@@ -1,0 +1,1 @@
+Op zoek naar badkamer tegels voor uw huis? Intercarro biedt u een breed scala van [Keramische muurtegels](https://www.intercarro.be/design-tegels/interior-design/badkamertegels/) in termen van hun kleur, grootte en vorm. Bezoek en ontdek onze toonzalen voor meer informatie over tegels te krijgen met de hulp van deskundigen.
